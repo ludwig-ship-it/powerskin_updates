@@ -1,5 +1,5 @@
 {
-    "version": "1.4.3",
-    "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/v1.4.3/PowerSkin-1.4.3.pkg",
-    "notes": "A Skin Tone Correction switch to see the skin tone with and without correction, and Undo now puts a dragged slider back where the drag began."
+    "version": "1.5",
+    "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/v1.5/PowerSkin-1.5.pkg",
+    "notes": "Controls right in the viewer: sliders, views, Auto Fix and a vectorscope on the picture, never in the export. Plus Shine Reduction and a switch for each slider."
 }
