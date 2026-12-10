@@ -1,5 +1,5 @@
 {
-    "version": "1.0.2",
-    "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.2/PowerGrid-1.0.2.pkg",
-    "notes": "Fenwick grid: eye line, chin line and a head oval for framing a person talking to camera, now with ticks that mark the square."
+    "version": "1.0.3",
+    "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.3/PowerGrid-1.0.3.pkg",
+    "notes": "Add to Final Cut Overlays: save your grids as a viewer overlay that shows during playback and never exports."
 }
