@@ -1,5 +1,5 @@
 {
-    "version": "1.0.3",
-    "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.3/PowerGrid-1.0.3.pkg",
-    "notes": "Add to Final Cut Overlays: save your grids as a viewer overlay that shows during playback and never exports."
+    "version": "1.0.4",
+    "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.4/PowerGrid-1.0.4.pkg",
+    "notes": "Name your viewer overlays, a clear confirmation when one is added, and Reveal in Finder."
 }
