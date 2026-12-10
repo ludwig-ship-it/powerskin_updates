@@ -1,5 +1,5 @@
 {
-    "version": "1.0.4",
-    "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.4/PowerGrid-1.0.4.pkg",
-    "notes": "Name your viewer overlays, a clear confirmation when one is added, and Reveal in Finder."
+  "version": "1.0.5",
+  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.5/PowerGrid-1.0.5.pkg",
+  "notes": "Blue section names in the inspector and a Get more PowerApps link."
 }
