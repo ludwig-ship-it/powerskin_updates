@@ -1,0 +1,5 @@
+{
+    "version": "1.0.1",
+    "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/checker-v1.0.1/PowerSkinChecker-1.0.1.pkg",
+    "notes": "Adds a check for updates, in the inspector and in the app."
+}
