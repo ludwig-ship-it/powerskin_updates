@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.7/PowerGrid-1.0.7.pkg",
-  "notes": "Rulers in the viewer: pull guides out of them, double-click a guide to remove it."
+  "version": "1.0.8",
+  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.8/PowerGrid-1.0.8.pkg",
+  "notes": "A warning before one of your own overlays is replaced, and Check for Updates in the inspector."
 }
