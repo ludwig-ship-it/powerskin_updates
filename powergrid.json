@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.6/PowerGrid-1.0.6.pkg",
-  "notes": "Viewer overlays are saved for Final Cut Pro Creator Studio too."
+  "version": "1.0.7",
+  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.7/PowerGrid-1.0.7.pkg",
+  "notes": "Rulers in the viewer: pull guides out of them, double-click a guide to remove it."
 }
