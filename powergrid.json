@@ -1,5 +1,5 @@
 {
-  "version": "1.0.9",
-  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.9/PowerGrid-1.0.9.pkg",
-  "notes": "Colors for the guides and custom colors, presets, snapping to the rulers, and safe zones at 90% and 80% with a 4:3 center cut."
+  "version": "1.0.10",
+  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.10/PowerGrid-1.0.10.pkg",
+  "notes": "PowerGrid now also comes as a video effect you drag onto a clip, installed together with the title."
 }
