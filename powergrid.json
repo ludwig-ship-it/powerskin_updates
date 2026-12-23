@@ -1,5 +1,5 @@
 {
-  "version": "1.0.12",
-  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.12/PowerGrid-1.0.12.pkg",
-  "notes": "New grid: Social 9:16 for vertical video, with the eye line, caption zone and the areas the apps cover."
+  "version": "1.0.13",
+  "url": "https://github.com/ludwig-ship-it/powerskin_updates/releases/download/grid-v1.0.13/PowerGrid-1.0.13.pkg",
+  "notes": "Safe zones for YouTube Shorts, Instagram Reels and TikTok, each with its own opacity, and a Manual link."
 }
